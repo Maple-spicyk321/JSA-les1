@@ -1,0 +1,27 @@
+.item{
+    background-color: #80cbc4;
+    border: 1px solid #fff;
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+.item1{
+    background-color: #80cbc4;
+    border: 1px solid #fff;
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+.container{
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    grid-row-gap:10px ;
+    grid-row-gap: 25px ;
+    background-color: #3e2723;
+    padding: 10px;
+    border-radius: 10px;
+}
+.item1{
+    grid-column-start: 1;
+    grid-column-end:3 ;
+}
